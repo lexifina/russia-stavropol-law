@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Stavropol Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 06:18 UTC, Stavropol Krai: Official Internet Portal of Legal Information (region26): 12 addresses read; 11 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-06 06:07 UTC, Stavropol Krai: Official Internet Portal of Legal Information (region26): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Stavropol Krai: Official Internet Portal of Legal Information (region26)](http://publication.pravo.gov.ru/documents/block/region26) | `zakony-<year>/` | daily | 2026-12-05 06:18 UTC | changes found | watched |
+| [Stavropol Krai: Official Internet Portal of Legal Information (region26)](http://publication.pravo.gov.ru/documents/block/region26) | `zakony-<year>/` | daily | 2026-12-06 06:07 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 06:06](checks/2026-12.md#ru-pravo-stavropol-20261206t060636z) | pravo-stavropol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 06:17](checks/2026-12.md#ru-pravo-stavropol-20261205t061750z) | pravo-stavropol | 12 | 11 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-stavropol-law/compare/bea2a771e102...d02bb0abb051) |
 | [2026-12-04 05:58](checks/2026-12.md#ru-pravo-stavropol-20261204t055831z) | pravo-stavropol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-03 05:56](checks/2026-12.md#ru-pravo-stavropol-20261203t055644z) | pravo-stavropol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
