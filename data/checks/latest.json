@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:24:02Z",
+ "generated": "2026-12-07T06:20:43Z",
  "latest": {
   "pravo-stavropol|russia/stavropol/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1709,
     "source_in_scope": 1709
    },
-   "check_id": "ru-pravo-stavropol-20261206T060636Z",
+   "check_id": "ru-pravo-stavropol-20261207T060206Z",
    "commits": null,
    "corpus": "russia/stavropol/acts",
    "error": null,
-   "finished": "2026-12-06T06:07:17Z",
+   "finished": "2026-12-07T06:02:48Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region26: 1709 law-type documents listed (every page read); 1709 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1709 law-type documents in block region26; newest published 2026-12-04",
    "source": "pravo-stavropol",
-   "started": "2026-12-06T06:06:36Z",
+   "started": "2026-12-07T06:02:06Z",
    "unexplained": 0,
    "update": {
     "parts": []
