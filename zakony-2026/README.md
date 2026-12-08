@@ -1,6 +1,6 @@
 # Stavropol Krai: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 25 versions, from 2026-01-30 (latest in force: 2026-12-04) · <http://publication.pravo.gov.ru/documents/block/region26>
+Законы 2026 · 26 versions, from 2026-01-30 (latest in force: 2026-12-07) · <http://publication.pravo.gov.ru/documents/block/region26>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -34,7 +34,15 @@
 | Закон № 123-кз | [123-kz.md](123-kz.md) | 1 | 2026-12-04 |
 | Закон № 124-кз | [124-kz.md](124-kz.md) | 1 | 2026-12-04 |
 | Закон № 125-кз | [125-kz.md](125-kz.md) | 1 | 2026-12-04 |
+| Закон № 126-кз | [126-kz.md](126-kz.md) | 1 | 2026-12-07 |
+| Закон № 127-кз | [127-kz.md](127-kz.md) | 1 | 2026-12-07 |
+| Закон № 128-кз | [128-kz.md](128-kz.md) | 1 | 2026-12-07 |
+| Закон № 129-кз | [129-kz.md](129-kz.md) | 1 | 2026-12-07 |
 | Закон № 13-кз | [13-kz.md](13-kz.md) | 1 | 2026-02-27 |
+| Закон № 130-кз | [130-kz.md](130-kz.md) | 1 | 2026-12-07 |
+| Закон № 131-кз | [131-kz.md](131-kz.md) | 1 | 2026-12-07 |
+| Закон № 132-п | [132-p.md](132-p.md) | 1 | 2026-12-07 |
+| Закон № 133-кз | [133-kz.md](133-kz.md) | 1 | 2026-12-07 |
 | Закон № 14-кз | [14-kz.md](14-kz.md) | 1 | 2026-02-27 |
 | Закон № 15-кз | [15-kz.md](15-kz.md) | 1 | 2026-02-27 |
 | Закон № 16-кз | [16-kz.md](16-kz.md) | 1 | 2026-02-27 |
