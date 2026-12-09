@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:22:54Z",
+ "generated": "2026-12-09T16:12:40Z",
  "latest": {
   "pravo-stavropol|russia/stavropol/acts": {
    "attempt": 1,
@@ -13,38 +13,25 @@
    },
    "census": {
     "checked": 1717,
-    "current": 1709,
+    "current": 1717,
     "gone": 0,
-    "held": 1709,
-    "newest_in_repo": "2026-12-04",
-    "pending": 8,
-    "repo": 1709,
+    "held": 1717,
+    "newest_in_repo": "2026-12-07",
+    "pending": 0,
+    "repo": 1717,
     "source_in_scope": 1717
    },
-   "check_id": "ru-pravo-stavropol-20261208T060203Z",
-   "commits": {
-    "count": 2,
-    "from": "7d65a84195fa6d02361198a61318864a9801b4aa",
-    "to": "8156ae59d293e78757b6949923d89627b3d4e48c"
-   },
+   "check_id": "ru-pravo-stavropol-20261209T155423Z",
+   "commits": null,
    "corpus": "russia/stavropol/acts",
    "error": null,
-   "finished": "2026-12-08T06:02:56Z",
+   "finished": "2026-12-09T15:55:08Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region26: 1717 law-type documents listed (every page read); 1709 held here; 8 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region26: 1717 law-type documents listed (every page read); 1717 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "2600202612070001",
-     "2600202612070002",
-     "2600202612070003",
-     "2600202612070004",
-     "2600202612070005",
-     "2600202612070006",
-     "2600202612070007",
-     "2600202612070008"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -52,35 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "2600202612070001",
-     "2600202612070002",
-     "2600202612070003",
-     "2600202612070004",
-     "2600202612070005",
-     "2600202612070006",
-     "2600202612070007",
-     "2600202612070008"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1717 law-type documents in block region26; newest published 2026-12-07",
    "source": "pravo-stavropol",
-   "started": "2026-12-08T06:02:03Z",
+   "started": "2026-12-09T15:54:23Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261208-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
