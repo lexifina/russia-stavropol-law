@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:10:40Z",
+ "generated": "2026-12-12T15:10:24Z",
  "latest": {
   "pravo-stavropol|russia/stavropol/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-stavropol-20261211T150546Z",
+   "check_id": "ru-pravo-stavropol-20261212T150531Z",
    "commits": null,
    "corpus": "russia/stavropol/acts",
    "error": "RuntimeError: russia-stavropol-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:05:48Z",
+   "finished": "2026-12-12T15:05:33Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-stavropol",
-   "started": "2026-12-11T15:05:46Z",
+   "started": "2026-12-12T15:05:31Z",
    "unexplained": 0,
    "verify": null
   }
