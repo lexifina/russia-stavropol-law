@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Stavropol Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:06 UTC, Stavropol Krai: Official Internet Portal of Legal Information (region26): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Stavropol Krai: Official Internet Portal of Legal Information (region26): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-stavropol-20261226t211054z) | pravo-stavropol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:06](checks/2026-12.md#ru-pravo-stavropol-20261223t080625z) | pravo-stavropol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:12](checks/2026-12.md#ru-pravo-stavropol-20261223t051212z) | pravo-stavropol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ru-pravo-stavropol-20261222t150614z) | pravo-stavropol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:06](checks/2026-12.md#ru-pravo-stavropol-20261222t140628z) | pravo-stavropol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:06](checks/2026-12.md#ru-pravo-stavropol-20261222t130600z) | pravo-stavropol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:59](checks/2026-11.md#ru-pravo-stavropol-20261129t055935z) | pravo-stavropol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 06:04](checks/2026-11.md#ru-pravo-stavropol-20261128t060452z) | pravo-stavropol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:54](checks/2026-11.md#ru-pravo-stavropol-20261127t055414z) | pravo-stavropol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 06:00](checks/2026-11.md#ru-pravo-stavropol-20261126t060016z) | pravo-stavropol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:35](checks/2026-11.md#ru-pravo-stavropol-20261125t063554z) | pravo-stavropol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:51](checks/2026-11.md#ru-pravo-stavropol-20261124t145103z) | pravo-stavropol | 12 | 7 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-stavropol-law/compare/5d019f6c2705...3a1c86edae60) |
 
 ## Check it yourself
 
